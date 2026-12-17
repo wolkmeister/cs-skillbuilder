@@ -1,5 +1,6 @@
 # Problem: Valid Anagram (LeetCode #242)
-# Approach: count letters in both strings, compare the dicts
+# Approach: one dict; count up for s, down for t, fail as soon as a count goes negative
+# Complexity: O(?) time, O(?) space
 # Complexity: O(n) time, O(1) space (at most number of chars)
 # Given two strings s and t, return True if t is an anagram of s
 # (same letters, same counts, any order), otherwise False.
@@ -36,3 +37,4 @@ print(is_anagram("", ""))                # expect True
 # 1. 2026-12-17 03:24  passed  "first solution"
 # 2. 2026-12-17 03:39  passed  "second solution: uses one dict that equals zero at the end"
 # 3. 2026-12-17 03:50  passed  "third solution: complexity comment fix and save a pass by not using "all""
+# 4. 2026-12-17 03:58  passed  "change approach comment"
