@@ -35,4 +35,4 @@ print(is_anagram("", ""))                # expect True
 # ---- Attempt log ----
 # 1. 2026-12-17 03:24  passed  "first solution"
 # 2. 2026-12-17 03:39  passed  "second solution: uses one dict that equals zero at the end"
-# 3. 2026-12-17 03:50  passed  "third solution:"
+# 3. 2026-12-17 03:50  passed  "third solution: complexity comment fix and save a pass by not using "all""
