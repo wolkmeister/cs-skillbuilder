@@ -10,10 +10,10 @@
 def two_sum(nums, target):
     check_dict = {}
     for i, n in enumerate(nums):
-        if (target - n) in check_dict:
-            return [check_dict[target - n], i]
-        else:
-            check_dict[n] = i
+        need = target - n
+        if (need) in check_dict:
+            return [check_dict[need], i]
+        check_dict[n] = i
     return []
 
 
@@ -26,3 +26,4 @@ print(two_sum([3, 9, 1, 8], 10))    # expect [1, 2]
 # ---- Attempt log ----
 # 1. 2026-12-17 04:31  asked Claude  "Ok I dont see the issue on line 13 here"
 # 2. 2026-12-17 04:40  passed  "sol 1"
+# 3. 2026-12-17 04:50  passed  "sol2 cleaned up"
