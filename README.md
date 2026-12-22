@@ -14,6 +14,7 @@ The commit history tells the same story. Each commit is one checkpoint, and the 
 - `system-design/`: design write-ups, added when I get there
 - `ml/`: machine learning and LLM work, added when I get there
 - `tools/setup.ps1`: the Windows setup script for this workflow
+- `trainer/`: the Interview Cake trainer, a study app with a full lesson, question-first hints and a step-by-step visualization for each of 33 Interview Cake problems (see `trainer/README.md`). Its reference solutions are lesson material written for the trainer; my own solutions stay in `dsa/`.
 
 Each topic is worked on its own branch (for example `dsa/01-hashing`), and each study session is merged into main as a pull request.
 
