@@ -1,0 +1,112 @@
+{
+ "version": "2026-12-22 03:56",
+ "tracks": [
+  {
+   "id": "ic",
+   "title": "Interview Cake",
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout"
+  }
+ ],
+ "modules": [
+  {
+   "id": "ic-01",
+   "track": "ic",
+   "title": "Hashing",
+   "folder": "dsa/01-hashing",
+   "file": "ic-01.json",
+   "count": 4,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 13
+  },
+  {
+   "id": "ic-02",
+   "track": "ic",
+   "title": "Two pointers",
+   "folder": "dsa/02-two-pointers",
+   "file": "ic-02.json",
+   "count": 3,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 9
+  },
+  {
+   "id": "ic-03",
+   "track": "ic",
+   "title": "Stacks",
+   "folder": "dsa/03-stacks",
+   "file": "ic-03.json",
+   "count": 4,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 11
+  },
+  {
+   "id": "ic-04",
+   "track": "ic",
+   "title": "Binary search",
+   "folder": "dsa/04-binary-search",
+   "file": "ic-04.json",
+   "count": 2,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 7
+  },
+  {
+   "id": "ic-05",
+   "track": "ic",
+   "title": "Linked lists",
+   "folder": "dsa/05-linked-lists",
+   "file": "ic-05.json",
+   "count": 5,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 14
+  },
+  {
+   "id": "ic-06",
+   "track": "ic",
+   "title": "Trees",
+   "folder": "dsa/06-trees",
+   "file": "ic-06.json",
+   "count": 4,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 13
+  },
+  {
+   "id": "ic-08",
+   "track": "ic",
+   "title": "Graphs",
+   "folder": "dsa/08-graphs",
+   "file": "ic-08.json",
+   "count": 2,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 8
+  },
+  {
+   "id": "ic-09",
+   "track": "ic",
+   "title": "Backtracking and recursion",
+   "folder": "dsa/09-backtracking",
+   "file": "ic-09.json",
+   "count": 1,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 5
+  },
+  {
+   "id": "ic-10",
+   "track": "ic",
+   "title": "Dynamic programming",
+   "folder": "dsa/10-dynamic-programming",
+   "file": "ic-10.json",
+   "count": 3,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 10
+  },
+  {
+   "id": "ic-11",
+   "track": "ic",
+   "title": "Math, randomness and bits",
+   "folder": "extras-math-and-bits",
+   "file": "ic-11.json",
+   "count": 5,
+   "courses": "Interview Cake weekly problems, worked in the cs-skillbuilder layout",
+   "cards": 12
+  }
+ ]
+}

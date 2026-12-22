@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Cake Trainer</title>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": []}</script>
+<meta name="claude:search" content="Interview Cake Trainer: 33 Interview Cake coding problems with a full step-by-step lesson, graduated hints and an animated visualization for each, plus a Python editor that runs the tests in the browser. Built to merge into CS Skillbuilder.">
+<link rel="stylesheet" href="cm/cm.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="ttl" id="ttl" title="All problems · Ctrl+P"><b id="title">Interview Cake Trainer</b><div class="meta"><code id="path"></code><span id="mod"></span></div></div>
+  <div class="grp">
+    <button id="teachBtn" class="prim" title="Full lesson for this problem · Ctrl+K">Teach me</button>
+    <button id="watchBtn" title="Step through the algorithm · Ctrl+I">Watch</button>
+    <button id="primerBtn" title="The pattern behind this problem">Primer</button>
+    <button id="solBtn" title="Reference solution">Solution</button>
+    <button id="cardsBtn" title="Flashcards · Ctrl+E">Cards</button>
+  </div>
+  <span class="sep"></span>
+  <div class="grp">
+    <button id="cp" title="Checkpoint: note what you changed · Ctrl+S">Checkpoint</button>
+    <button id="saveBtn" title="Download this file with its attempt log · Ctrl+Shift+S">Save .py</button>
+    <button id="run" class="run" title="Run tests · Ctrl+Enter">Loading…</button>
+    <button id="install" hidden>Install as app</button>
+  </div>
+</header>
+
+<div id="picker"><div id="ptop"><input id="pfilter" placeholder="Filter by name or pattern" aria-label="Filter problems" spellcheck="false"><span id="pcount"></span></div><div id="plist"></div></div>
+<div id="cpbar">
+  <input id="note" placeholder="What went wrong or what you changed" aria-label="Checkpoint note" maxlength="140">
+  <button id="cpsave" title="Enter">Save checkpoint</button>
+  <button id="cpcancel" title="Esc">Cancel</button>
+</div>
+<div id="msg"></div>
+
+<main>
+  <div class="ed" id="ed"></div>
+  <div class="side">
+    <div class="bar">
+      <span class="tabs" id="sideTabs">
+        <button data-t="prob" class="on" title="Problem · Ctrl+1">Problem</button>
+        <button data-t="hints" title="Hints · Ctrl+H">Hints<span class="n" id="hintN"></span></button>
+        <button data-t="out" title="Output · Ctrl+2"><span id="olab">Output</span></button>
+        <button data-t="hist" title="Attempt log · Ctrl+3">Log</button>
+        <button data-t="ask" title="Ask Claude · Ctrl+J">Ask</button>
+      </span>
+      <button id="clr" title="Clear output · Ctrl+L" hidden>Clear</button>
+    </div>
+    <div class="pane" id="p-prob"></div>
+    <div class="pane" id="p-hints" hidden></div>
+    <div class="pane" id="p-out" hidden><pre id="out"><span class="dim">Starting Python…</span></pre></div>
+    <div class="pane" id="p-hist" hidden><ul id="hist"></ul></div>
+    <div class="pane" id="p-ask" hidden>
+      <div id="ask">
+        <div id="thread"></div>
+        <form id="askf"><input id="q" placeholder="Why does my second test fail?" aria-label="Question for Claude" maxlength="500"><button id="qsend">Ask</button></form>
+      </div>
+    </div>
+  </div>
+
+  <section id="study" hidden aria-label="Lesson">
+    <div class="sbar">
+      <span class="tabs" id="studyTabs">
+        <button data-s="teach">Teach me first</button>
+        <button data-s="watch">Watch it run</button>
+        <button data-s="primer">Pattern primer</button>
+        <button data-s="sol">Solution</button>
+      </span>
+      <button id="fontDown" title="Smaller text">A−</button><button id="fontUp" title="Larger text">A+</button>
+      <button id="sclose" class="run" title="Back to your code · Esc">Back to code</button>
+    </div>
+    <div id="sbody"></div>
+  </section>
+</main>
+
+<div id="cards" hidden>
+  <div class="chead"><b>Flashcards</b><span id="cprog"></span><select id="cdeck" aria-label="Which cards"></select><button id="cclose" title="Close · Esc">Close</button></div>
+  <div id="cbody"></div>
+  <div id="cfoot"></div>
+</div>
+
+<div id="welcome" hidden>
+  <div class="box">
+    <h2>Interview Cake Trainer</h2>
+    <p>Each of the 33 problems comes with everything you need to learn it from scratch:</p>
+    <ol>
+      <li><b>Teach me first</b> opens a full lesson: the problem in plain words, the brute force, why it's slow, the key insight, the better approach step by step, complexity, and the usual mistakes.</li>
+      <li><b>Watch it run</b> steps through the algorithm on real inputs, with the line of code that's running highlighted.</li>
+      <li><b>Hints</b> ask you a question first and let you reveal the answer, one rung at a time.</li>
+      <li>Write your solution on the left and press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to run the tests.</li>
+      <li><b>Checkpoint</b> notes what you changed, and <b>Save .py</b> downloads the file with its attempt log in your cs-skillbuilder format.</li>
+    </ol>
+    <p style="color:var(--mute)">Ctrl+P lists every problem. Esc returns to your code from any lesson.</p>
+    <div class="row"><button id="wgo" class="run">Start with the first lesson</button></div>
+  </div>
+</div>
+
+<script src="cm/cm.js"></script>
+<script src="viz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
